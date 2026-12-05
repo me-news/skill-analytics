@@ -63055,7 +63055,7 @@
     },
     {
       "schemaVersion": 5,
-      "collectedAt": "2026-12-05T09:03:06.944Z",
+      "collectedAt": "2026-12-05T21:17:19.531Z",
       "date": "2026-12-05",
       "timezone": "Asia/Hong_Kong",
       "repository": "me-news/agent-skills",
@@ -63082,7 +63082,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/ai-news-pro",
             "version": "0.9.1",
             "metrics": {
-              "downloads": 960,
+              "downloads": 961,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -63099,7 +63099,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/menews",
             "version": "1.0.11",
             "metrics": {
-              "downloads": 1913,
+              "downloads": 1918,
               "installs": 36,
               "stars": 0,
               "versions": 12,
@@ -63116,7 +63116,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact",
             "version": "0.8.1",
             "metrics": {
-              "downloads": 932,
+              "downloads": 934,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -63133,7 +63133,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact-crypto",
             "version": "0.8.1",
             "metrics": {
-              "downloads": 946,
+              "downloads": 948,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -63150,7 +63150,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact-prediction-market",
             "version": "1.0.1",
             "metrics": {
-              "downloads": 894,
+              "downloads": 895,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -63167,7 +63167,7 @@
             "url": "https://clawhub.ai/me-news/skills/me-featured-events",
             "version": "1.1.0",
             "metrics": {
-              "downloads": 504,
+              "downloads": 505,
               "installs": 0,
               "stars": 0,
               "versions": 1,
