@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
-  "collectedAt": "2026-12-16T21:43:35.881Z",
-  "date": "2026-12-16",
+  "collectedAt": "2026-12-17T07:17:59.234Z",
+  "date": "2026-12-17",
   "timezone": "Asia/Hong_Kong",
   "repository": "me-news/agent-skills",
   "sharedPlatforms": {
@@ -61,7 +61,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/aimpact",
         "version": "0.8.1",
         "metrics": {
-          "downloads": 971,
+          "downloads": 972,
           "installs": 16,
           "stars": 0,
           "versions": 2,
@@ -78,7 +78,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/aimpact-crypto",
         "version": "0.8.1",
         "metrics": {
-          "downloads": 986,
+          "downloads": 987,
           "installs": 16,
           "stars": 0,
           "versions": 2,
@@ -112,7 +112,7 @@
         "url": "https://clawhub.ai/me-news/skills/me-featured-events",
         "version": "1.1.0",
         "metrics": {
-          "downloads": 537,
+          "downloads": 539,
           "installs": 0,
           "stars": 0,
           "versions": 1,
@@ -284,66 +284,126 @@
       "slug": "ai-news-pro",
       "priority": 1,
       "data": {
-        "status": "error",
+        "status": "ok",
         "url": "https://agentskill.sh/@me-news/ai-news-pro",
         "apiUrl": "https://agentskill.sh/api/skills/me-news%2Fai-news-pro",
-        "error": "HTTP 503 Service Unavailable",
-        "metrics": {}
+        "metrics": {
+          "installs": 0,
+          "installs24h": 0,
+          "installs3d": 0,
+          "installs7d": 0,
+          "securityScore": 95,
+          "qualityScore": 0,
+          "githubStars": 1,
+          "ratingCount": 0
+        },
+        "verified": false,
+        "lastCrawledAt": "2026-08-20T10:57:54.283Z"
       }
     },
     {
       "slug": "menews",
       "priority": 2,
       "data": {
-        "status": "error",
+        "status": "ok",
         "url": "https://agentskill.sh/@me-news/menews",
         "apiUrl": "https://agentskill.sh/api/skills/me-news%2Fmenews",
-        "error": "HTTP 503 Service Unavailable",
-        "metrics": {}
+        "metrics": {
+          "installs": 0,
+          "installs24h": 0,
+          "installs3d": 0,
+          "installs7d": 0,
+          "securityScore": 95,
+          "qualityScore": 0,
+          "githubStars": 1,
+          "ratingCount": 0
+        },
+        "verified": false,
+        "lastCrawledAt": "2026-08-20T10:58:14.602Z"
       }
     },
     {
       "slug": "aimpact",
       "priority": 3,
       "data": {
-        "status": "error",
+        "status": "ok",
         "url": "https://agentskill.sh/@me-news/aimpact",
         "apiUrl": "https://agentskill.sh/api/skills/me-news%2Faimpact",
-        "error": "HTTP 503 Service Unavailable",
-        "metrics": {}
+        "metrics": {
+          "installs": 0,
+          "installs24h": 0,
+          "installs3d": 0,
+          "installs7d": 0,
+          "securityScore": 95,
+          "qualityScore": 0,
+          "githubStars": 1,
+          "ratingCount": 0
+        },
+        "verified": false,
+        "lastCrawledAt": "2026-08-20T10:58:03.786Z"
       }
     },
     {
       "slug": "aimpact-crypto",
       "priority": 4,
       "data": {
-        "status": "error",
+        "status": "ok",
         "url": "https://agentskill.sh/@me-news/aimpact-crypto",
         "apiUrl": "https://agentskill.sh/api/skills/me-news%2Faimpact-crypto",
-        "error": "HTTP 503 Service Unavailable",
-        "metrics": {}
+        "metrics": {
+          "installs": 0,
+          "installs24h": 0,
+          "installs3d": 0,
+          "installs7d": 0,
+          "securityScore": 95,
+          "qualityScore": 0,
+          "githubStars": 1,
+          "ratingCount": 0
+        },
+        "verified": false,
+        "lastCrawledAt": "2026-08-20T10:57:56.953Z"
       }
     },
     {
       "slug": "aimpact-prediction-market",
       "priority": 5,
       "data": {
-        "status": "error",
+        "status": "ok",
         "url": "https://agentskill.sh/@me-news/aimpact-prediction-market",
         "apiUrl": "https://agentskill.sh/api/skills/me-news%2Faimpact-prediction-market",
-        "error": "HTTP 503 Service Unavailable",
-        "metrics": {}
+        "metrics": {
+          "installs": 0,
+          "installs24h": 0,
+          "installs3d": 0,
+          "installs7d": 0,
+          "securityScore": 95,
+          "qualityScore": 0,
+          "githubStars": 1,
+          "ratingCount": 0
+        },
+        "verified": false,
+        "lastCrawledAt": "2026-08-20T10:58:00.488Z"
       }
     },
     {
       "slug": "me-featured-events",
       "priority": 6,
       "data": {
-        "status": "error",
+        "status": "ok",
         "url": "https://agentskill.sh/@me-news/me-featured-events",
         "apiUrl": "https://agentskill.sh/api/skills/me-news%2Fme-featured-events",
-        "error": "HTTP 503 Service Unavailable",
-        "metrics": {}
+        "metrics": {
+          "installs": 0,
+          "installs24h": 0,
+          "installs3d": 0,
+          "installs7d": 0,
+          "securityScore": 100,
+          "qualityScore": 0,
+          "githubStars": 1,
+          "ratingCount": 0
+        },
+        "verified": false,
+        "lastCrawledAt": "2026-08-20T10:58:12.536Z"
       }
     }
   ],
@@ -386,7 +446,7 @@
         "version": "1.0.11",
         "source": "clawhub",
         "metrics": {
-          "downloads": 1880,
+          "downloads": 1882,
           "installs": 36,
           "stars": 0,
           "versions": 3,
@@ -400,7 +460,7 @@
         "claimable": true,
         "verified": false,
         "contentZhAvailable": false,
-        "updatedAt": "2026-12-16T21:43:42.124Z",
+        "updatedAt": "2026-12-16T22:14:00.198Z",
         "note": "SkillHub metrics are stored separately and are not added to other platforms."
       }
     },
