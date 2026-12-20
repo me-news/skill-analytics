@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
-  "collectedAt": "2026-12-19T17:37:39.940Z",
-  "date": "2026-12-19",
+  "collectedAt": "2026-12-20T06:18:53.285Z",
+  "date": "2026-12-20",
   "timezone": "Asia/Hong_Kong",
   "repository": "me-news/agent-skills",
   "sharedPlatforms": {
@@ -27,7 +27,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/ai-news-pro",
         "version": "0.9.1",
         "metrics": {
-          "downloads": 1002,
+          "downloads": 1005,
           "installs": 16,
           "stars": 0,
           "versions": 2,
@@ -44,7 +44,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/menews",
         "version": "1.0.11",
         "metrics": {
-          "downloads": 1984,
+          "downloads": 1989,
           "installs": 36,
           "stars": 0,
           "versions": 12,
@@ -61,7 +61,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/aimpact",
         "version": "0.8.1",
         "metrics": {
-          "downloads": 984,
+          "downloads": 988,
           "installs": 16,
           "stars": 0,
           "versions": 2,
@@ -78,7 +78,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/aimpact-crypto",
         "version": "0.8.1",
         "metrics": {
-          "downloads": 996,
+          "downloads": 1001,
           "installs": 16,
           "stars": 0,
           "versions": 2,
@@ -95,7 +95,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/aimpact-prediction-market",
         "version": "1.0.1",
         "metrics": {
-          "downloads": 932,
+          "downloads": 937,
           "installs": 16,
           "stars": 0,
           "versions": 2,
@@ -112,7 +112,7 @@
         "url": "https://clawhub.ai/me-news/skills/me-featured-events",
         "version": "1.1.0",
         "metrics": {
-          "downloads": 554,
+          "downloads": 557,
           "installs": 0,
           "stars": 0,
           "versions": 1,
@@ -446,7 +446,7 @@
         "version": "1.0.11",
         "source": "clawhub",
         "metrics": {
-          "downloads": 1894,
+          "downloads": 1899,
           "installs": 36,
           "stars": 0,
           "versions": 3,
@@ -460,7 +460,7 @@
         "claimable": true,
         "verified": false,
         "contentZhAvailable": false,
-        "updatedAt": "2026-12-18T21:52:47.641Z",
+        "updatedAt": "2026-12-19T23:24:37.731Z",
         "note": "SkillHub metrics are stored separately and are not added to other platforms."
       }
     },
@@ -552,10 +552,10 @@
       "slug": "me-featured-events",
       "priority": 6,
       "data": {
-        "status": "pending-index",
+        "status": "error",
         "url": "https://skillhub.cloud.tencent.com/skills/clawhub_me-news/me-featured-events",
         "apiUrl": "https://api.skillhub.cn/api/v1/skills/me-featured-events?namespace=clawhub_me-news",
-        "error": "SkillHub has not indexed this skill yet.",
+        "error": "HTTP 522 Connection Timeout with Origin Server",
         "metrics": {}
       }
     }
