@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
-  "collectedAt": "2026-12-20T17:45:44.814Z",
-  "date": "2026-12-20",
+  "collectedAt": "2026-12-21T07:15:49.201Z",
+  "date": "2026-12-21",
   "timezone": "Asia/Hong_Kong",
   "repository": "me-news/agent-skills",
   "sharedPlatforms": {
@@ -44,7 +44,7 @@
         "url": "https://clawhub.ai/jamesmenews/skills/menews",
         "version": "1.0.11",
         "metrics": {
-          "downloads": 1990,
+          "downloads": 1992,
           "installs": 36,
           "stars": 0,
           "versions": 12,
@@ -112,7 +112,7 @@
         "url": "https://clawhub.ai/me-news/skills/me-featured-events",
         "version": "1.1.0",
         "metrics": {
-          "downloads": 557,
+          "downloads": 558,
           "installs": 0,
           "stars": 0,
           "versions": 1,
@@ -386,7 +386,7 @@
         "version": "1.0.11",
         "source": "clawhub",
         "metrics": {
-          "downloads": 1900,
+          "downloads": 1904,
           "installs": 36,
           "stars": 0,
           "versions": 3,
@@ -400,7 +400,7 @@
         "claimable": true,
         "verified": false,
         "contentZhAvailable": false,
-        "updatedAt": "2026-12-20T15:33:15.866Z",
+        "updatedAt": "2026-12-20T21:53:08.697Z",
         "note": "SkillHub metrics are stored separately and are not added to other platforms."
       }
     },
@@ -470,7 +470,7 @@
         "version": "1.0.1",
         "source": "clawhub",
         "metrics": {
-          "downloads": 822,
+          "downloads": 826,
           "installs": 16,
           "stars": 0,
           "versions": 1,
@@ -484,7 +484,7 @@
         "claimable": true,
         "verified": false,
         "contentZhAvailable": false,
-        "updatedAt": "2026-12-19T14:42:30.543Z",
+        "updatedAt": "2026-12-20T21:07:54.256Z",
         "note": "SkillHub metrics are stored separately and are not added to other platforms."
       }
     },
