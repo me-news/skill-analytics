@@ -72506,7 +72506,7 @@
     },
     {
       "schemaVersion": 5,
-      "collectedAt": "2026-12-22T07:32:33.352Z",
+      "collectedAt": "2026-12-22T19:54:49.929Z",
       "date": "2026-12-22",
       "timezone": "Asia/Hong_Kong",
       "repository": "me-news/agent-skills",
@@ -72550,7 +72550,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/menews",
             "version": "1.0.11",
             "metrics": {
-              "downloads": 1995,
+              "downloads": 1999,
               "installs": 36,
               "stars": 0,
               "versions": 12,
@@ -72567,7 +72567,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact",
             "version": "0.8.1",
             "metrics": {
-              "downloads": 994,
+              "downloads": 995,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -72584,7 +72584,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact-crypto",
             "version": "0.8.1",
             "metrics": {
-              "downloads": 1006,
+              "downloads": 1007,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -72618,7 +72618,7 @@
             "url": "https://clawhub.ai/me-news/skills/me-featured-events",
             "version": "1.1.0",
             "metrics": {
-              "downloads": 560,
+              "downloads": 564,
               "installs": 0,
               "stars": 0,
               "versions": 1,
