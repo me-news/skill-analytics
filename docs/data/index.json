@@ -74758,7 +74758,7 @@
     },
     {
       "schemaVersion": 5,
-      "collectedAt": "2026-12-26T07:16:38.870Z",
+      "collectedAt": "2026-12-26T18:04:36.207Z",
       "date": "2026-12-26",
       "timezone": "Asia/Hong_Kong",
       "repository": "me-news/agent-skills",
@@ -74802,7 +74802,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/menews",
             "version": "1.0.11",
             "metrics": {
-              "downloads": 2016,
+              "downloads": 2017,
               "installs": 36,
               "stars": 0,
               "versions": 12,
@@ -74819,7 +74819,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact",
             "version": "0.8.1",
             "metrics": {
-              "downloads": 1005,
+              "downloads": 1006,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -74836,7 +74836,7 @@
             "url": "https://clawhub.ai/jamesmenews/skills/aimpact-crypto",
             "version": "0.8.1",
             "metrics": {
-              "downloads": 1017,
+              "downloads": 1018,
               "installs": 16,
               "stars": 0,
               "versions": 2,
@@ -75176,7 +75176,7 @@
             "version": "0.9.1",
             "source": "clawhub",
             "metrics": {
-              "downloads": 861,
+              "downloads": 863,
               "installs": 16,
               "stars": 0,
               "versions": 1,
@@ -75190,7 +75190,7 @@
             "claimable": true,
             "verified": false,
             "contentZhAvailable": false,
-            "updatedAt": "2026-12-25T15:38:28.115Z",
+            "updatedAt": "2026-12-26T16:07:33.336Z",
             "note": "SkillHub metrics are stored separately and are not added to other platforms."
           }
         },
@@ -75232,7 +75232,7 @@
             "version": "0.8.1",
             "source": "clawhub",
             "metrics": {
-              "downloads": 798,
+              "downloads": 799,
               "installs": 16,
               "stars": 0,
               "versions": 1,
@@ -75246,7 +75246,7 @@
             "claimable": true,
             "verified": false,
             "contentZhAvailable": false,
-            "updatedAt": "2026-12-25T15:48:38.638Z",
+            "updatedAt": "2026-12-26T18:04:12.279Z",
             "note": "SkillHub metrics are stored separately and are not added to other platforms."
           }
         },
@@ -75260,7 +75260,7 @@
             "version": "0.8.1",
             "source": "clawhub",
             "metrics": {
-              "downloads": 857,
+              "downloads": 858,
               "installs": 16,
               "stars": 0,
               "versions": 1,
@@ -75274,7 +75274,7 @@
             "claimable": false,
             "verified": false,
             "contentZhAvailable": false,
-            "updatedAt": "2026-12-25T15:38:43.026Z",
+            "updatedAt": "2026-12-26T16:12:44.760Z",
             "note": "SkillHub metrics are stored separately and are not added to other platforms."
           }
         },
@@ -75288,7 +75288,7 @@
             "version": "1.0.1",
             "source": "clawhub",
             "metrics": {
-              "downloads": 830,
+              "downloads": 831,
               "installs": 16,
               "stars": 0,
               "versions": 1,
@@ -75302,7 +75302,7 @@
             "claimable": true,
             "verified": false,
             "contentZhAvailable": false,
-            "updatedAt": "2026-12-25T15:43:29.803Z",
+            "updatedAt": "2026-12-26T17:03:57.700Z",
             "note": "SkillHub metrics are stored separately and are not added to other platforms."
           }
         },
